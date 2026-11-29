@@ -9,9 +9,7 @@
 ---
 
 ## 🚀 Sharpening My Capabilities
-- Python 🐍  
-- C Language 💻  
-- R Language 📊  
+- Python 🐍   
 - Java ☕  
 - Power BI 📈  
 - MS Office Suite 📂  
@@ -33,8 +31,6 @@
 ## 💻 Programming Languages
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python" width="50" />
-  <img src="https://skillicons.dev/icons?i=c" width="50" />
-  <img src="https://www.r-project.org/logo/Rlogo.png" width="50" />
   <img src="https://skillicons.dev/icons?i=java" width="50" />
 </p>
 
